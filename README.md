@@ -75,3 +75,11 @@ Repository
 "GitHub - Laundry Management System" (https://github.com/halidahamzah-byte/Laundry-Manajemen-System)
 
 Proyek Akhir Mata Kuliah Pemrograman Berorientasi Objek (PBO).
+## Akun Login Demo
+
+| Role | Username | Password |
+|---|---|---|
+| Admin | admin | admin123 |
+| Kasir | kasir | kasir123 |
+
+Akun di atas digunakan untuk pengujian aplikasi.
